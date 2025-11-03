@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="Check your eligibility for stimulus assistance funds in under 2 minutes">
+    <title>Claim Your Stimulus Assistance Money Today</title>
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Stimulus Assistance Eligibility Check">
+    <meta property="og:description" content="Millions of Americans are eligible for unclaimed stimulus assistance funds">
+    <meta property="og:type" content="website">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            background: #ffffff;
+            font-size: 17px;
+        }
+        
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            padding: 60px 20px 80px;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 42px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 24px;
+            letter-spacing: -0.02em;
+        }
+        
+        .hero p {
+            font-size: 19px;
+            line-height: 1.7;
+            margin-bottom: 36px;
+            opacity: 0.95;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            padding: 18px 48px;
+            font-size: 19px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 14px rgba(16, 185, 129, 0.4);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .cta-button:hover {
+            background: #059669;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.5);
+        }
+        
+        .cta-button:active {
+            transform: translateY(0);
+        }
+        
+        /* Trust Signals */
+        .trust-signals {
+            background: #f9fafb;
+            padding: 48px 20px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 24px;
+            max-width: 680px;
+            margin: 0 auto;
+        }
+        
+        .trust-item {
+            text-align: center;
+            padding: 16px;
+        }
+        
+        .trust-icon {
+            width: 48px;
+            height: 48px;
+            background: #dbeafe;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 12px;
+            font-size: 24px;
+        }
+        
+        .trust-item h3 {
+            font-size: 14px;
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 4px;
+        }
+        
+        .trust-item p {
+            font-size: 13px;
+            color: #6b7280;
+            line-height: 1.5;
+        }
+        
+        /* How It Works */
+        .how-it-works {
+            padding: 64px 20px;
+            background: white;
+        }
+        
+        .section-title {
+            font-size: 32px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 48px;
+            color: #1f2937;
+        }
+        
+        .steps {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .step {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 36px;
+            align-items: flex-start;
+        }
+        
+        .step-number {
+            min-width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+        
+        .step-content h3 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #1f2937;
+        }
+        
+        .step-content p {
+            color: #4b5563;
+            line-height: 1.7;
+            font-size: 16px;
+        }
+        
+        /* Trust Metrics */
+        .trust-metrics {
+            background: #f0f9ff;
+            padding: 48px 20px;
+        }
+        
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 32px;
+            max-width: 680px;
+            margin: 0 auto;
+        }
+        
+        .metric {
+            text-align: center;
+        }
+        
+        .metric-icon {
+            width: 56px;
+            height: 56px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 16px;
+            font-size: 28px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+        
+        .metric h3 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 8px;
+        }
+        
+        .metric p {
+            font-size: 26px;
+            font-weight: 700;
+            color: #1e3a8a;
+        }
+        
+        /* FAQ Section */
+        .faq {
+            padding: 64px 20px;
+            background: white;
+        }
+        
+        .faq-list {
+            max-width: 680px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            margin-bottom: 32px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        
+        .faq-item h3 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 12px;
+        }
+        
+        .faq-item p {
+            color: #4b5563;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+        
+        /* Final CTA */
+        .final-cta {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            padding: 64px 20px;
+            text-align: center;
+            color: white;
+        }
+        
+        .final-cta h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .final-cta p {
+            font-size: 18px;
+            margin-bottom: 32px;
+            opacity: 0.95;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1f2937;
+            color: #9ca3af;
+            padding: 32px 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+        
+        footer a {
+            color: #9ca3af;
+            text-decoration: none;
+            margin: 0 12px;
+        }
+        
+        footer a:hover {
+            color: #d1d5db;
+        }
+        
+        .footer-links {
+            margin-bottom: 16px;
+        }
+        
+        .geo-notice {
+            margin-top: 16px;
+            font-size: 13px;
+            color: #6b7280;
+        }
+        
+        /* Mobile Optimization */
+        @media (max-width: 640px) {
+            .hero h1 {
+                font-size: 34px;
+            }
+            
+            .hero p {
+                font-size: 17px;
+            }
+            
+            .cta-button {
+                padding: 16px 36px;
+                font-size: 17px;
+                width: 100%;
+                max-width: 320px;
+            }
+            
+            .section-title {
+                font-size: 28px;
+            }
+            
+            .trust-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .metrics-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="container">
+            <h1>Claim Your Stimulus Assistance Money Today</h1>
+            <p>Millions of Americans are eligible for unclaimed stimulus assistance funds. Check your eligibility in under 2 minutes and claim what's rightfully yours.</p>
+            <a href="https://uplevelrewarded.com/aff_c?offer_id=3202&aff_id=159931" target="_blank" rel="nofollow noopener noreferrer" class="cta-button">Check My Eligibility Now →</a>
+        </div>
+    </div>
+
+    <!-- Trust Signals -->
+    <div class="trust-signals">
+        <div class="trust-grid">
+            <div class="trust-item">
+                <div class="trust-icon">🔒</div>
+                <h3>Secure & Protected</h3>
+                <p>Industry-standard encryption protects your data</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">⚡</div>
+                <h3>Fast Processing</h3>
+                <p>Streamlined eligibility verification system</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">✓</div>
+                <h3>Trusted Service</h3>
+                <p>Committed to client satisfaction</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon">📋</div>
+                <h3>Fully Compliant</h3>
+                <p>Operating within regulatory guidelines</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Check Your Eligibility</h3>
+                        <p>Answer a few quick questions to see if you qualify for stimulus assistance funds. The process is simple and takes less than 2 minutes.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Complete Verification</h3>
+                        <p>Based on your answers, you may be eligible for assistance. Complete the verification process to confirm your eligibility status.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Receive Your Funds</h3>
+                        <p>Once verified, receive your stimulus assistance via your preferred payment method within the standard processing timeframe.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Metrics -->
+    <section class="trust-metrics">
+        <div class="container">
+            <div class="metrics-grid">
+                <div class="metric">
+                    <div class="metric-icon">⏱️</div>
+                    <h3>Average Processing Time</h3>
+                    <p>Under 15 Minutes</p>
+                </div>
+                <div class="metric">
+                    <div class="metric-icon">📊</div>
+                    <h3>Eligibility Verification Rate</h3>
+                    <p>95%+</p>
+                </div>
+                <div class="metric">
+                    <div class="metric-icon">⭐</div>
+                    <h3>Client Satisfaction Score</h3>
+                    <p>4.8/5</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>What is the Stimulus Assistance Program?</h3>
+                    <p>The Stimulus Assistance Program helps eligible Americans access relief funds designed to provide economic support during challenging times. These funds are part of broader government initiatives to support individuals and families.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>How do I know if I qualify?</h3>
+                    <p>Eligibility is based on several factors including your income level, filing status, and household size. Our quick eligibility check will analyze your information and determine if you may qualify for assistance.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Is there any cost?</h3>
+                    <p>No. The eligibility check and verification process are provided at no cost to you. There are no fees to apply for or receive benefits.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>How long does it take?</h3>
+                    <p>The initial eligibility check takes just 60 seconds. If you qualify, the verification process typically takes 3-5 business days, and funds are usually received within 1-2 weeks after verification is complete.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Is my information safe?</h3>
+                    <p>Absolutely. We use bank-level 256-bit SSL encryption to protect all your data. We never share your information with third parties without your explicit consent, and all data is handled in compliance with federal privacy regulations.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>What documents do I need?</h3>
+                    <p>For the verification process, you'll need a valid ID, your Social Security Number, and recent tax return information (if applicable). Our system will guide you through exactly what's needed based on your specific situation.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Can I check my eligibility right now?</h3>
+                    <p>Yes! You can start your eligibility check right now. The process is fast, secure, and available 24/7.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Still have questions?</h3>
+                    <p>Our support team is here to help. Start your eligibility check and you'll have access to additional resources and assistance throughout the process.</p>
+                    <p style="margin-top: 20px;">
+                        <a href="https://uplevelrewarded.com/aff_c?offer_id=3202&aff_id=159931" target="_blank" rel="nofollow noopener noreferrer" class="cta-button">Start Your Eligibility Check</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Ready to Check Your Eligibility?</h2>
+            <p>Don't leave money on the table. See if you qualify in under 2 minutes.</p>
+            <a href="https://uplevelrewarded.com/aff_c?offer_id=3202&aff_id=159931" target="_blank" rel="nofollow noopener noreferrer" class="cta-button">Verify My Status Now →</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <div class="geo-notice">
+                Available to residents of the United States aged 18 and over.
+            </div>
+            <p style="margin-top: 12px;">&copy; 2024 Stimulus Relief. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
